@@ -1,0 +1,34 @@
+@font-face{
+    font-family: 'TT Fors';
+    src: url(TT\ Fors\ Trial\ Medium.ttf);
+}
+
+.navbar{
+    background-color: #5b00ed;
+    
+
+}
+
+.navbar-brand, .nav-link{
+    font-family: 'TT Fors', sans-serif;
+    color: whitesmoke;
+}
+
+.navbar-brand{
+    font-weight: 600;
+}
+
+span{
+    font-size: 2rem;
+    color: whitesmoke;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+span:focus{
+    box-shadow: none;
+    outline: none;
+    border: none;
+    
+}
